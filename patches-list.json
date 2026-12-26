@@ -1,0 +1,108 @@
+{
+  "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file. If you are not using semantic release, then on every release regenerate this file by running \"./gradlew generatePatchesList\" and commit patches-list.json with patches-bundle.json",
+  "version": "3.3.0-beta5",
+  "patches": [
+    {
+      "name": "mpvFG 10-bit P010 hardware decode fix",
+      "description": "Fixes the swapped COLOR_FormatYUVP010 (0x36) / AV_PIX_FMT_P010LE (0x9e) mapping in libavcodec.so when matching the known mpvRx FFmpeg build.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.gyrolet.mpvrx",
+          "name": "mpvRx",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#7C6CFF",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "3.4.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "mpvFG Frame Generation",
+      "description": "Adds the MEMC-Vulkan frame generation engine, dual 8-bit/10-bit profiles, auto-config init, and mpvFG settings activity to mpvRx.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.gyrolet.mpvrx",
+          "name": "mpvRx",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#7C6CFF",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "3.4.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "mpvFG app name",
+      "description": "Renames the launcher app label from mpvRx to mpvFG.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "app.gyrolet.mpvrx",
+          "name": "mpvRx",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#7C6CFF",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "3.4.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    }
+  ]
+}
