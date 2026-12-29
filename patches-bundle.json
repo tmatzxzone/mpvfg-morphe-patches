@@ -1,7 +1,7 @@
 {
-  "created_at": "",
-  "description": "",
-  "download_url": "",
+  "created_at": "2026-12-27T13:55:00Z",
+  "description": "MEMC-Vulkan Frame Generation and Native 10-bit P010 Hardware Decode Fix for mpvRx",
+  "download_url": "https://github.com/tmatzxzone/mpvfg-morphe-patches/releases/download/v3.3.0-beta5/patches-3.3.0-beta5.mpp",
   "signature_download_url": "",
-  "version": ""
+  "version": "v3.3.0-beta5"
 }
